@@ -1,0 +1,21 @@
+body {
+  background-image: url("background0.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.card {
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+  background-color: #33006f;
+  color: white;
+  font-weight: bold;
+}
+.btn {
+  cursor: pointer;
+}
+
+.card-header {
+  text-align: center;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
